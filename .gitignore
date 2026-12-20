@@ -1,0 +1,7 @@
+# Local artifacts
+*.bak
+*.mdf
+*.ldf
+*.ndf
+results/
+*.log
